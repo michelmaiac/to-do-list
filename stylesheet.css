@@ -1,0 +1,33 @@
+nav{
+    margin-top: 100px;
+    background-color: #8FBC8F;
+    width: 330px;
+    height: 110px;
+    border-radius: 8px;
+    }
+    #trf{
+        margin-top: 20px;
+        border-radius: 4px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    button{
+        margin-top: 12px;
+        border-radius: 4px;
+        background-color: #FFFACD;
+        transition: all ease 0.3s;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    button:hover{
+        transform: scale(1.15);
+        background-color: #FFD700 ;
+    }
+body{
+    background-color: aliceblue;
+}
+header{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#ppw{
+    margin-top: -25px;
+    
+}

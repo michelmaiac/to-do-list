@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>atvgithub</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<center>
+    <header> To-Do list </header>
+    <body>
+    <nav id="ppp">
+    <input type="text" id="trf" placeholder="Insira sua tarefa">
+    <br>
+    <button id="btn">Adicionar Tarefas</button>
+    </nav></center>
+   <center> <nav id="ppw">
+        <ul id="lista">
+            
+        </ul>
+    </nav></center>
+</body>
+<script>
+const input = document.getElementById("trf");
+const botao = document.getElementById("btn");
+const lista = document.getElementById("lista");
+
+botao.addEventListener("click", btn);
+
+function btn(){
+
+    const texto = input.value;
+
+    if(texto === ""){
+        return;
+    }
+
+
+    const item = document.createElement("li");
+
+   
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+
+    
+    const textoTarefa = document.createTextNode(texto);
+
+    
+    const botaoExcluir = document.createElement("button");
+    botaoExcluir.textContent = "Excluir";
+
+    botaoExcluir.addEventListener("click", function(){
+        item.remove();
+    });
+
+    item.appendChild(checkbox);
+    item.appendChild(textoTarefa);
+    item.appendChild(botaoExcluir);
+
+    lista.appendChild(item);
+
+    input.value = "";
+}
+</script>
+</html>
